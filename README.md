@@ -1,4 +1,4 @@
-# StockPicker — Multi-Agent Stock Research with CrewAI Framework
+# StockPicker — Multi-Agent Stock Research with CrewAI
 
 StockPicker is an agentic application that uses the **CrewAI** framework to coordinate multiple agents for discovering trending companies, researching them, and selecting the most promising investment candidate. It supports both a **CLI** workflow and a **Gradio UI**.
 
